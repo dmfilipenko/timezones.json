@@ -937,7 +937,7 @@
   },
   {
     "value": "Arabian Standard Time",
-    "abbr": "AST",
+    "abbr": "GST",
     "offset": 4,
     "isdst": false,
     "text": "(UTC+04:00) Abu Dhabi, Muscat",
