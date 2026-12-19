@@ -103,12 +103,11 @@
   },
   {
     "value": "Mountain Standard Time (Mexico)",
-    "abbr": "MDT",
-    "offset": -6,
-    "isdst": true,
-    "text": "(UTC-07:00) Chihuahua, La Paz, Mazatlan",
+    "abbr": "MST",
+    "offset": -7,
+    "isdst": false,
+    "text": "(UTC-07:00) La Paz, Mazatlan",
     "utc": [
-      "America/Chihuahua",
       "America/Mazatlan"
     ]
   },
@@ -170,13 +169,14 @@
   },
   {
     "value": "Central Standard Time (Mexico)",
-    "abbr": "CDT",
-    "offset": -5,
-    "isdst": true,
+    "abbr": "CST",
+    "offset": -6,
+    "isdst": false,
     "text": "(UTC-06:00) Guadalajara, Mexico City, Monterrey",
     "utc": [
       "America/Bahia_Banderas",
       "America/Cancun",
+      "America/Chihuahua",
       "America/Merida",
       "America/Mexico_City",
       "America/Monterrey"
@@ -277,9 +277,9 @@
   {
     "value": "Venezuela Standard Time",
     "abbr": "VST",
-    "offset": -4.5,
+    "offset": -4,
     "isdst": false,
-    "text": "(UTC-04:30) Caracas",
+    "text": "(UTC-04:00) Caracas",
     "utc": [
       "America/Caracas"
     ]
@@ -287,9 +287,9 @@
   {
     "value": "Paraguay Standard Time",
     "abbr": "PYT",
-    "offset": -4,
+    "offset": -3,
     "isdst": false,
-    "text": "(UTC-04:00) Asuncion",
+    "text": "(UTC-03:00) Asuncion",
     "utc": [
       "America/Asuncion"
     ]
@@ -439,9 +439,9 @@
   {
     "value": "Greenland Standard Time",
     "abbr": "GDT",
-    "offset": -3,
+    "offset": -1,
     "isdst": true,
-    "text": "(UTC-03:00) Greenland",
+    "text": "(UTC-02:00) Greenland",
     "utc": [
       "America/Godthab"
     ]
@@ -689,9 +689,9 @@
   {
     "value": "Namibia Standard Time",
     "abbr": "NST",
-    "offset": 1,
+    "offset": 2,
     "isdst": false,
-    "text": "(UTC+01:00) Windhoek",
+    "text": "(UTC+02:00) Windhoek",
     "utc": [
       "Africa/Windhoek"
     ]
@@ -734,7 +734,7 @@
     "abbr": "SDT",
     "offset": 3,
     "isdst": false,
-    "text": "(UTC+02:00) Damascus",
+    "text": "(UTC+03:00) Damascus",
     "utc": [
       "Asia/Damascus"
     ]
@@ -855,7 +855,7 @@
   {
     "value": "Kaliningrad Standard Time",
     "abbr": "KST",
-    "offset": 3,
+    "offset": 2,
     "isdst": false,
     "text": "(UTC+02:00) Kaliningrad",
     "utc": [
@@ -927,9 +927,9 @@
   },
   {
     "value": "Iran Standard Time",
-    "abbr": "IDT",
-    "offset": 4.5,
-    "isdst": true,
+    "abbr": "IRST",
+    "offset": 3.5,
+    "isdst": false,
     "text": "(UTC+03:30) Tehran",
     "utc": [
       "Asia/Tehran"
@@ -949,9 +949,9 @@
   },
   {
     "value": "Azerbaijan Standard Time",
-    "abbr": "ADT",
-    "offset": 5,
-    "isdst": true,
+    "abbr": "AZT",
+    "offset": 4,
+    "isdst": false,
     "text": "(UTC+04:00) Baku",
     "utc": [
       "Asia/Baku"
@@ -1155,9 +1155,9 @@
   {
     "value": "North Asia Standard Time",
     "abbr": "NAST",
-    "offset": 8,
+    "offset": 7,
     "isdst": false,
-    "text": "(UTC+08:00) Krasnoyarsk",
+    "text": "(UTC+07:00) Krasnoyarsk",
     "utc": [
       "Asia/Krasnoyarsk"
     ]
